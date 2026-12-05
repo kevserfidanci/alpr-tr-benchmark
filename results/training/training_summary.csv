@@ -1,0 +1,7 @@
+file,model,data,epochs,epochs_completed,best_epoch,batch,imgsz,device,optimizer,lr0,seed,precision,recall,mAP50,mAP50_95,train_time_h,date,version,name
+y10_b16_best.pt,yolov10n.pt,/kaggle/working/License-Plate-Recognition-1/data.yaml,20,20,20,16,640,,auto,0.01,0,0.97276,0.93697,0.97817,0.69212,0.559,2026-11-29T16:00:42.972555,8.4.48,yolo10_batch16
+y11_b16_best.pt,yolo11n.pt,/kaggle/working/License-Plate-Recognition-1/data.yaml,20,20,20,16,640,"0,1",auto,0.01,0,0.98595,0.95376,0.98184,0.69109,0.506,2026-05-11T16:23:20.309458,8.4.48,yolo11_batch16
+y12_b16_best.pt,yolo12n.pt,/kaggle/working/License-Plate-Recognition-1/data.yaml,20,20,20,16,640,"0,1",auto,0.01,0,0.9817,0.95518,0.98125,0.69262,0.598,2026-05-10T18:28:38.758699,8.4.48,yolo12_batch16
+y26_b16_best.pt,yolo26n.pt,/kaggle/working/License-Plate-Recognition-1/data.yaml,20,20,20,16,640,"0,1",auto,0.01,0,0.97307,0.94799,0.98383,0.69797,0.708,2026-05-10T20:24:19.960596,8.4.48,yolo26_batch16
+y8_b16_best.pt,yolov8n.pt,/kaggle/working/License-Plate-Recognition-1/data.yaml,20,20,20,16,640,,auto,0.01,0,0.98471,0.9597,0.98181,0.69685,0.468,2026-05-09T21:54:44.310306,8.4.48,yolo8_batch16
+y9_b16_best.pt,yolov9t.pt,/kaggle/working/License-Plate-Recognition-1/data.yaml,20,20,20,16,640,,auto,0.01,0,0.98276,0.95642,0.98196,0.6982,0.713,2026-05-09T23:44:15.983500,8.4.48,yolo9_batch16

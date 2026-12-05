@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+videos/
+runs/
+*.mp4
+*.avi
+data/ground_truth/*.txt

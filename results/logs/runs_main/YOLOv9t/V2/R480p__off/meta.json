@@ -1,0 +1,73 @@
+{
+  "config": {
+    "video": "D:\\PythonProjects\\Python2026Codes\\3KevserALP\\work03122026\\KevserALPWorkVer03122026\\alpr-tr-benchmark\\videos\\V2.mp4",
+    "weights": "D:\\PythonProjects\\Python2026Codes\\3KevserALP\\work03122026\\KevserALPWorkVer03122026\\alpr-tr-benchmark\\weights\\y9_b16_best.pt",
+    "condition": "R480p",
+    "filter_mode": "off",
+    "yolo_conf": 0.5,
+    "imgsz": 640,
+    "tracker": "botsort.yaml",
+    "max_reads": 10,
+    "pad_x": 0.05,
+    "pad_y": 0.1,
+    "paddle_conf": 0.6,
+    "seed": 0,
+    "device": null,
+    "max_frames": null,
+    "gpu_log_every": 250
+  },
+  "code_sha256": "90d6f377738241657fd014a7c16f273e80e06aaaf836aba311372b59bbb14d97",
+  "frames": 2043,
+  "source_fps": 30.0,
+  "video_sha256": "853f32ea4a465bb615064d86c8c8909fa60b502c4c71c84f6d8d6106287e2f5b",
+  "weights_sha256": "ed955b88c97f56929d9ca54018612c6a85404bc43804b475430b5e6f7b338187",
+  "wall_time_s": 89.86,
+  "environment": {
+    "python": "3.10.14",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "opencv": "4.11.0",
+    "numpy": "1.26.4",
+    "ultralytics": "8.4.48",
+    "torch": "2.5.1+cu121",
+    "easyocr": "1.7.2",
+    "lap": "0.5.14",
+    "cuda": "12.1",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "engines": {
+    "easyocr": true,
+    "paddleocr": true
+  },
+  "paddle_worker": {
+    "python": "3.10.14",
+    "executable": "C:\\Users\\QUANTUM\\anaconda3\\envs\\alpr-paddle\\python.exe",
+    "paddleocr": "2.9.1",
+    "paddlepaddle-gpu": "2.6.2",
+    "numpy": "1.26.4",
+    "opencv-python": "4.11.0.86",
+    "dll_dir": "C:\\Users\\QUANTUM\\anaconda3\\envs\\alpr-paddle\\Library\\bin",
+    "cudnn64_8.dll": true,
+    "mem_limit_mb": 2048,
+    "ocr_version": "PP-OCRv3"
+  },
+  "gpu_start": {
+    "temperature.gpu": 47.0,
+    "clocks.sm": 1890.0,
+    "clocks.max.sm": 3105.0,
+    "memory.used": 852.0,
+    "memory.total": 8188.0,
+    "utilization.gpu": 3.0,
+    "power.draw": 13.99,
+    "pstate": "P0"
+  },
+  "gpu_end": {
+    "temperature.gpu": 45.0,
+    "clocks.sm": 570.0,
+    "clocks.max.sm": 3105.0,
+    "memory.used": 1288.0,
+    "memory.total": 8188.0,
+    "utilization.gpu": 35.0,
+    "power.draw": 6.68,
+    "pstate": "P5"
+  }
+}

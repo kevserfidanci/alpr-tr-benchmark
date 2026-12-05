@@ -1,0 +1,5 @@
+id,filename,original_name,source_url,channel,title,clip_start,clip_end,width,height,frames,gt_plates,conditions,sha256
+V1,V1.mp4,ornek1.mp4,https://www.youtube.com/watch?v=lk1ASAvAcqQ,HWYitalia,"4K | Driving in ISTANBUL, Turkey - Intense Traffic",,,1280,720,3245,28,"Istanbul, dusk",cb035129097b5f04f5279f77de19ba1f73a9e4095ed13e99de4a8f736add5bd2
+V2,V2.mp4,ornek2.mp4,https://www.youtube.com/watch?v=1q7XRwgx5h4,Drive & Travel,Denizli Turkey 4K Drive | City Tour & Road to Pamukkale,,,1920,1080,2043,27,"Denizli, bright sun / glare",853f32ea4a465bb615064d86c8c8909fa60b502c4c71c84f6d8d6106287e2f5b
+V3,V3.mp4,ornek3.mp4,https://www.youtube.com/watch?v=YJhObE5q9CQ,Road To Jrs,Istanbul Main Downtown Night - Scenic Driving Tour in 4K,,,1920,1080,5826,13,"Istanbul, night",1e4555c4e40dbe97bff4715ef4d8ff77fccc491ac5a26afb7f03d1eac15b7da6
+V4,V4.mp4,ornek4.mp4,https://www.youtube.com/watch?v=l_vcj-Dcamk,Driving Tours 4K,"Downtown, Istanbul - Scenic Driving Tour in 4K",,,1920,1080,5217,40,"Istanbul downtown, dense traffic",3db740bb434dc7a2552eddcc1cfadaba24095529d2ab9219902b1a44fe3546a7

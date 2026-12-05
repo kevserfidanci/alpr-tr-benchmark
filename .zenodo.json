@@ -1,0 +1,28 @@
+{
+  "title": "alpr-tr-benchmark: reproducible real-time Turkish licence plate recognition benchmark",
+  "upload_type": "software",
+  "description": "Code, trained YOLO weights, configurations, result tables and per-frame/GPU logs for: S. K. Fidancı, C. Deniz, Real-time Turkish licence plate recognition from moving-vehicle video: tracker configuration, detectors, OCR engines and syntax correction evaluated reproducibly (submitted to the Journal of Real-Time Image Processing). The study extends the first author's MSc thesis (Aydın Adnan Menderes University, 2026), supervised by the second author. Ground-truth plate lists and per-reading OCR logs contain personal data (KVKK) and are available on request under restricted access.",
+  "creators": [
+    {
+      "name": "Fidancı, Sümeyra Kevser",
+      "affiliation": "Aydın Adnan Menderes University",
+      "orcid": "0009-0000-9247-6337"
+    },
+    {
+      "name": "Deniz, Coşkun",
+      "affiliation": "Aydın Adnan Menderes University",
+      "orcid": "0000-0001-8383-3195"
+    }
+  ],
+  "license": "AGPL-3.0-or-later",
+  "keywords": [
+    "licence plate recognition",
+    "real-time video processing",
+    "multi-object tracking",
+    "YOLO",
+    "OCR",
+    "reproducibility"
+  ],
+  "version": "1.0.0",
+  "notes": "Partially supported by the Aydın Adnan Menderes University Scientific Research Projects Coordination Office, Project No. MF25001."
+}

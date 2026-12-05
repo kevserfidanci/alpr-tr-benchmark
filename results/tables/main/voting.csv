@@ -1,0 +1,7 @@
+model,tracks_correct,mean_convergence_reads,voted_strings,mean_lev_to_nearest_gt
+YOLOv8n,121,2.42,217,1.244
+YOLOv9t,121,2.91,208,1.25
+YOLOv10n,138,2.25,217,0.912
+YOLO11n,119,2.2,214,1.131
+YOLOv12n,115,2.2,177,0.944
+YOLO26n,132,1.53,232,1.108

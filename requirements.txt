@@ -1,0 +1,8 @@
+# Main environment (Python 3.10). PaddleOCR goes into a separate environment, see README.
+ultralytics==8.4.48          # version that trained the released weights
+lap>=0.5.12                  # tracker dependency
+opencv-python>=4.8
+numpy>=1.24
+pyyaml>=6.0
+easyocr==1.7.2
+pytest>=7
