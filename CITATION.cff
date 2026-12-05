@@ -13,5 +13,5 @@ authors:
     given-names: Coşkun
     affiliation: "Department of Electrical and Electronics Engineering, Faculty of Engineering, Aydın Adnan Menderes University"
     orcid: "https://orcid.org/0000-0001-8383-3195"
-repository-code: "https://github.com/kevserfidanci/alpr-tr-benchmark-"
+repository-code: "https://github.com/kevserfidanci/alpr-tr-benchmark"
 keywords: [licence plate recognition, real-time video processing, multi-object tracking, YOLO, PaddleOCR, EasyOCR, Turkish licence plates, reproducibility]
