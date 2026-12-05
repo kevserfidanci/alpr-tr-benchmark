@@ -151,4 +151,5 @@ Code: AGPL-3.0 (as Ultralytics). Weights: derived from Ultralytics models (AGPL-
 the Roboflow Universe dataset (see its licence). Videos: property of their uploaders, not
 redistributed. Please cite the paper and the Zenodo record (`CITATION.cff`).
 
-Repository: https://github.com/kevserfidanci/alpr-tr-benchmark-
+Repository: https://github.com/kevserfidanci/alpr-tr-benchmark
+
