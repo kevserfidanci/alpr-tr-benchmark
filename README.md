@@ -3,9 +3,9 @@
 Code, weights, configurations and logs for
 
 > S. K. Fidancı, C. Deniz. *Real-time Turkish licence plate recognition from moving-vehicle
-> video: tracker configuration, detectors, OCR engines and syntax correction evaluated
-> reproducibly.* Submitted to the Journal of Real-Time Image Processing (2026).
-
+> video: tracker configuration, detectors, OCR engines, and syntax correction evaluated
+> reproducibly.* Manuscript under review (2026).
+> 
 The study extends the first author's MSc thesis (Aydın Adnan Menderes University, 2026),
 supervised by the second author. The repository reproduces every table and figure of the
 paper from the released weights and the four public test videos.
